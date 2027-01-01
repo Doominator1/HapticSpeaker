@@ -13,6 +13,18 @@ Two versions:
 - A Force Touch trackpad (built-in or Magic Trackpad)
 - Swift compiler (`xcode-select --install`)
 
+## Download
+
+Get the zip from the [latest release](https://github.com/Doominator1/HapticSpeaker/releases/latest) (Apple silicon and Intel), unzip it, and open a terminal in the unzipped folder.
+
+The binaries aren't notarized by Apple, so macOS blocks them at first. To allow them:
+
+```bash
+xattr -d com.apple.quarantine HapticSpeaker HapticBass
+```
+
+Then run `./HapticSpeaker` or `./HapticBass`.
+
 ## Build and run
 
 ```bash
